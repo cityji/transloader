@@ -1,0 +1,26 @@
+{
+    "downloads": [
+        {
+            "timestamp": 1769842159,
+            "filename": "json",
+            "url": "https:\/\/httpbin.org\/json",
+            "success": true,
+            "filesize": 429
+        },
+        {
+            "timestamp": 1769842218,
+            "filename": "png",
+            "url": "https:\/\/httpbin.org\/image\/png",
+            "success": true,
+            "filesize": 8090
+        },
+        {
+            "timestamp": 1769842220,
+            "filename": "jpeg",
+            "url": "https:\/\/httpbin.org\/image\/jpeg",
+            "success": true,
+            "filesize": 35588
+        }
+    ],
+    "settings": []
+}
